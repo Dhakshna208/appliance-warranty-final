@@ -1,0 +1,13 @@
+{
+    "name": "warranty-tracker",
+    "version": "1.0.0",
+    "description": "Appliance Warranty Tracker",
+    "scripts": {
+        "server": "cd server && npm run dev",
+        "client": "cd client && npm run dev",
+        "start": "concurrently \"npm run server\" \"npm run client\""
+    },
+    "dependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
